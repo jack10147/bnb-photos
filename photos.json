@@ -19,6 +19,21 @@
  ],
  "photos": [
   {
+   "id": "mx66uxfd-ejgjw6",
+   "path": "photos/unsorted/mx66uxfd-ejgjw6.jpg",
+   "thumb": "thumbs/unsorted/mx66uxfd-ejgjw6.jpg",
+   "sha": "fb2542263e7a0205342588c0bc86ad2014c55469",
+   "tsha": "08a2d635e9696b5b30902a80452016cb43eb7af4",
+   "w": 1440,
+   "h": 1841,
+   "size": 269158,
+   "tsize": 19852,
+   "name": "613.jpg",
+   "takenAt": null,
+   "uploadedAt": "2026-12-02T13:55:46.286Z",
+   "album": null
+  },
+  {
    "id": "mx66ter3-i1oh0b",
    "path": "photos/unsorted/mx66ter3-i1oh0b.jpg",
    "thumb": "thumbs/unsorted/mx66ter3-i1oh0b.jpg",
