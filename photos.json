@@ -15,11 +15,6 @@
    "id": "a-mw0zyiu9-df9354",
    "name": "zeo",
    "createdAt": "2026-11-03T18:04:03.404Z"
-  },
-  {
-   "id": "a-tmp-select-delete-test",
-   "name": "tmp-select-delete-test",
-   "createdAt": "2026-12-02T13:25:54Z"
   }
  ],
  "photos": [
@@ -8986,7 +8981,7 @@
    "w": 1152,
    "h": 2048,
    "size": 437839,
-   "name": "загрузка (1).png",
+   "name": "\u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 (1).png",
    "takenAt": null,
    "uploadedAt": "2026-11-02T07:51:27.407Z",
    "album": "a-mvyyerpd-jagyd9"
@@ -9000,7 +8995,7 @@
    "w": 1152,
    "h": 2048,
    "size": 122523,
-   "name": "загрузка.png",
+   "name": "\u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430.png",
    "takenAt": null,
    "uploadedAt": "2026-11-02T07:51:28.491Z",
    "album": "a-mvyyerpd-jagyd9"
@@ -11524,42 +11519,6 @@
    "takenAt": null,
    "uploadedAt": "2026-11-02T07:46:02.594Z",
    "album": "a-mvyyerpd-jagyd9"
-  },
-  {
-   "id": "tmp-sel-del-1",
-   "name": "red.png",
-   "album": "a-tmp-select-delete-test",
-   "path": "photos/tmp-select-delete-test/tmp-sel-del-1.png",
-   "thumb": "thumbs/tmp-select-delete-test/tmp-sel-del-1.png",
-   "sha": "2b4e49b77c97c4b2f302fea855f2ad5323a5e684",
-   "tsha": "2b4e49b77c97c4b2f302fea855f2ad5323a5e684",
-   "bytes": 136,
-   "uploadedAt": "2026-12-02T13:25:54Z",
-   "type": "png"
-  },
-  {
-   "id": "tmp-sel-del-2",
-   "name": "green.png",
-   "album": "a-tmp-select-delete-test",
-   "path": "photos/tmp-select-delete-test/tmp-sel-del-2.png",
-   "thumb": "thumbs/tmp-select-delete-test/tmp-sel-del-2.png",
-   "sha": "0be622a5aad51fbd39e20a757560114b6ecb6fff",
-   "tsha": "0be622a5aad51fbd39e20a757560114b6ecb6fff",
-   "bytes": 136,
-   "uploadedAt": "2026-12-02T13:25:54Z",
-   "type": "png"
-  },
-  {
-   "id": "tmp-sel-del-3",
-   "name": "blue.png",
-   "album": "a-tmp-select-delete-test",
-   "path": "photos/tmp-select-delete-test/tmp-sel-del-3.png",
-   "thumb": "thumbs/tmp-select-delete-test/tmp-sel-del-3.png",
-   "sha": "84d1d18658dab973d359172c8d8062d566b0cc5d",
-   "tsha": "84d1d18658dab973d359172c8d8062d566b0cc5d",
-   "bytes": 136,
-   "uploadedAt": "2026-12-02T13:25:54Z",
-   "type": "png"
   }
  ]
 }
